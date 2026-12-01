@@ -3,11 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Daniel Skyrud | Videograf & Innholdsprodusent</title>
-    <meta
-      name="description"
-      content="Personlig portefølje for Daniel Skyrud – videograf og digital innholdsprodusent."
-    />
+    <title>Videograf i Fredrikstad | SoMe-video, klipp og color grading – Daniel Skyrud</title>
+<meta name="description" content="Daniel Skyrud er videograf og klipper i Fredrikstad. Jeg lager SoMe-video, reklame, klipp og color grading for bedrifter og filmprosjekter i Østfold, Oslo og resten av landet." />
+<link rel="canonical" href="https://skyrudmedia.com/" />
+
+<meta property="og:title" content="Daniel Skyrud – Videograf i Fredrikstad" />
+<meta property="og:description" content="SoMe-video, klipp og color grading for bedrifter og filmprosjekter." />
+<meta property="og:image" content="https://skyrudmedia.com/assets/Promobilde.png" />
+<meta property="og:url" content="https://skyrudmedia.com/" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Skyrud Media",
+  "url": "https://skyrudmedia.com",
+  "telephone": "+4799504331",
+  "description": "Videograf og klipper i Fredrikstad: SoMe-video, reklame, klipp og color grading.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Fredrikstad", "addressCountry": "NO" },
+  "areaServed": ["Fredrikstad", "Østfold", "Oslo", "Norge"]
+}
+</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -312,33 +328,32 @@
 </section>
 
       <!-- PROSESS SEKSJON (FORBEDRET) -->
-      <section class="process section" id="prosess">
-        <div class="process-header">
-          <h2>Min prosess</h2>
-        </div>
+      <section class="section" id="tjenester">
+  <div class="process-header">
+    <p class="eyebrow">Tjenester</p>
+    <h2>Hva kan jeg hjelpe deg med?</h2>
+  </div>
 
-        <div class="timeline">
+  <div class="timeline">
+    <div class="process-card">
+      <h3>SoMe-innhold</h3>
+      <p>Korte videoer for Instagram, TikTok og YouTube, fra idé til ferdig klipp. Enkeltprosjekter eller faste månedspakker.</p>
+      <span class="service-price">Fra X kr</span>
+    </div>
 
-          <div class="process-card">
-            <span class="step-badge">1</span>
-            <h3>Idé & Kartlegging</h3>
-            <p>Starter med en ide, som utvikler seg til manus og storyboards. Deretter kartlegger jeg logistikken.</p>
-          </div>
+    <div class="process-card">
+      <h3>Klipp & motion graphics</h3>
+      <p>Klipp, lyd og animasjon i After Effects og DaVinci Resolve. Send meg råmaterialet ditt, så ordner jeg resten.</p>
+      <span class="service-price">Fra X kr</span>
+    </div>
 
-          <div class="process-card">
-            <span class="step-badge">2</span>
-            <h3>Opptak & Produksjon</h3>
-            <p>Jeg gjennomfører innspillinger med fokus på høy visuell kvalitet og kreative vinklinger på filmsett.</p>
-          </div>
-
-          <div class="process-card">
-            <span class="step-badge">3</span>
-            <h3>Etterarbeid</h3>
-            <p>I denne fasen skjer mye av magien. Klipp, lyddesign, color-grading og VFX.</p>
-          </div>
-
-        </div>
-      </section>
+    <div class="process-card">
+      <h3>Color grading</h3>
+      <p>Fra log til ferdig look, for kortfilm, reklame og musikkvideo. <a href="colorings/" style="color: var(--accent);">Se før og etter →</a></p>
+      <span class="service-price">Fra X kr</span>
+    </div>
+  </div>
+</section>
       <section class="section grade-teaser-section">
   <a class="grade-teaser" href="colorings/">
     <div class="grade-teaser-text">
@@ -398,28 +413,27 @@
             value="fabb8098-fa56-4bf3-8931-f2695a5ad50f"
           >
 
-          <label>
-            Navn
-            <input type="text" name="name" required />
-          </label>
+          <input type="hidden" name="access_key" value="fabb8098-fa56-4bf3-8931-f2695a5ad50f">
+          <input type="hidden" name="subject" value="Ny henvendelse fra skyrudmedia.com">
+          <input type="checkbox" name="botcheck" style="display:none;">
+
+          <label>Navn <input type="text" name="name" required /></label>
+          <label>E-post <input type="email" name="email" required /></label>
 
           <label>
-            E-post
-            <input type="email" name="email" required />
+            Hva gjelder det?
+            <select name="prosjekttype">
+              <option>SoMe-innhold</option>
+              <option>Klipp / motion graphics</option>
+              <option>Color grading</option>
+              <option>Reklame / event</option>
+              <option>Annet</option>
+            </select>
           </label>
 
-          <label>
-            Melding
-            <textarea
-              name="message"
-              rows="5"
-              required
-            ></textarea>
-          </label>
+          <label>Melding <textarea name="message" rows="5" required></textarea></label>
 
-          <button class="button primary" type="submit">
-            Send melding
-          </button>
+          <button class="button primary" type="submit">Send melding</button>
 
         </form>
 
@@ -431,7 +445,7 @@
   </main>
 
   <footer class="footer">
-    <p style="color: black;">Skyrud Media</p>
+    <p style="color: white;">Skyrud Media · Fredrikstad</p>
     <p style="color: white;">daniel.skyrud@hotmail.com · +47 995 04 331</p>
   </footer>
 <div class="camera-flash" aria-hidden="true"></div>
