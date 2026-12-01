@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color grading | Daniel Skyrud</title>
+    <meta name="description" content="Color grading-eksempler av Daniel Skyrud. Dra i slideren for å se forskjellen mellom log-opptak og ferdig grade." />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="colorings.css" />
+  </head>
+  <body>
+
+    <header class="site-header is-scrolled">
+      <a class="brand" href="../index.html" aria-label="Tilbake til hovedsiden">
+        <span class="brand-mark">DS</span>
+        <span>Daniel Skyrud</span>
+      </a>
+      <a class="back-link" href="../index.html">← Hovedsiden</a>
+    </header>
+
+    <main class="colorings section">
+
+      <div class="colorings-heading">
+        <p class="eyebrow">Color grading</p>
+        <h2>Fra log til ferdig color grade.</h2>
+        <p>Dra musepekeren over for å se før og etter.</p>
+      </div>
+
+      <div class="grade-slider" id="gradeSlider">
+
+        <button class="slider-arrow" type="button" id="gradePrev" aria-label="Forrige grade">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div class="grade-main">
+          <div class="compare" id="compare" style="--pos: 50%">
+            <img class="compare-graded" id="imgGraded" alt="Etter: ferdig grade" />
+            <img class="compare-log" id="imgLog" alt="Før: log-opptak" />
+
+            <span class="compare-label compare-label-log">Log</span>
+            <span class="compare-label compare-label-graded">Grade</span>
+
+            <div class="compare-handle" aria-hidden="true">
+              <span class="compare-knob">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 6L2 12L8 18M16 6L22 12L16 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+
+            <input class="compare-range" id="compareRange" type="range" min="0" max="100" value="50" aria-label="Sammenlign log og grade" />
+          </div>
+
+          <div class="grade-details">
+            <h3 id="gradeTitle"></h3>
+            <p id="gradeDesc"></p>
+            <span class="grade-count" id="gradeCount"></span>
+          </div>
+
+          <div class="slider-dots" id="gradeDots" aria-label="Velg grade"></div>
+        </div>
+
+        <button class="slider-arrow" type="button" id="gradeNext" aria-label="Neste grade">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+      </div>
+
+      <div class="colorings-cta">
+        <p>Trenger du color grading til ditt prosjekt?</p>
+        <a class="button secondary" href="../index.html#kontakt">La oss ta en prat</a>
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      <p style="color: white;">Skyrud Media</p>
+      <p style="color: white;">daniel.skyrud@hotmail.com · +47 995 04 331</p>
+    </footer>
+
+    <script src="colorings.js"></script>
+  </body>
+</html>
